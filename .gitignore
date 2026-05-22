@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+sample_resumes/
+create_sample_resume.py
+*.pdf
